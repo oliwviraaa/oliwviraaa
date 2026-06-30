@@ -14,10 +14,6 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=oliwviraaa&color=ff8fc7&style=flat-square&label=Visitas+no+perfil" alt="profile views"/>
-</p>
-
 <br>
 
 ## 🌸 Sobre mim
