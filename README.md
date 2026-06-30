@@ -1,7 +1,5 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFC1E3,100:FF8FC7&height=200&section=header&text=Giovanna%20Vasconcelos&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engenharia%20de%20Software%20%40%20UCB%20%7C%20Foco%20em%20Dados&descAlignY=58&descSize=16" width="100%"/>
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFC1E3,100:FF8FC7&height=200&section=header&text=Giovanna%20Vasconcelos&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=50" width="100%"/>
 </div>
 
 <p align="center">
@@ -34,23 +32,6 @@ Estudante de **Engenharia de Software** na **Universidade Católica de Brasília
   <img src="https://skillicons.dev/icons?i=python,git,github&theme=light" />
 </p>
 
-<table align="center">
-  <tr>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=python" width="40"/><br>
-      <b>Python</b>
-    </td>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=git" width="40"/><br>
-      <b>Git</b>
-    </td>
-    <td align="center" width="120">
-      <img src="https://skillicons.dev/icons?i=github" width="40"/><br>
-      <b>GitHub</b>
-    </td>
-  </tr>
-</table>
-
 <br>
 
 ## 🎯 Objetivos atuais
@@ -65,12 +46,8 @@ Estudante de **Engenharia de Software** na **Universidade Católica de Brasília
 ## 📊 Estatísticas no GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=oliwviraaa&show_icons=true&theme=transparent&hide_border=true&title_color=d4537e&icon_color=ff8fc7&text_color=702459&bg_color=00000000" width="48%"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=oliwviraaa&theme=transparent&hide_border=true&ring=ff8fc7&fire=d4537e&currStreakLabel=d4537e&background=00000000" width="48%"/>
-</p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=oliwviraaa&layout=compact&theme=transparent&hide_border=true&title_color=d4537e&text_color=702459&bg_color=00000000" width="55%"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=oliwviraaa&theme=transparent&hide_border=true&ring=ff8fc7&fire=d4537e&currStreakLabel=d4537e&background=00000000" width="48%"/>
 </p>
 
 <br>
