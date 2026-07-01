@@ -18,7 +18,7 @@
 
 ## 🌸 Sobre mim
 
-Estudante de **Engenharia de Software** na **Universidade Católica de Brasília (UCB)**, atualmente cursando o **4º semestre**. Tenho foco em **Dados**, e venho desenvolvendo minhas bases em programação e controle de versão para construir uma trajetória sólida na área.
+Sou estudante de **Engenharia de Software** na **Universidade Católica de Brasília (UCB)**, atualmente no **4º semestre**, com interesse na área de **Dados**. Estou construindo uma base sólida em programação, versionamento de código e boas práticas de desenvolvimento, buscando evoluir continuamente por meio de estudos e projetos práticos.
 
 <br>
 
@@ -32,17 +32,17 @@ Estudante de **Engenharia de Software** na **Universidade Católica de Brasília
 
 ## 🎯 Objetivos atuais
 
-- Consolidar minha base em **Python**
-- Aprender **SQL** e fundamentos de bancos de dados
-- Aperfeiçoar fluxos de trabalho com **Git e GitHub**
-- Desenvolver meus primeiros projetos práticos na área de Dados
+* Fortalecer meus conhecimentos em **Python**
+* Aprender **SQL** e fundamentos de bancos de dados
+* Aprimorar minhas práticas com **Git** e **GitHub**
+* Desenvolver projetos práticos voltados para a área de Dados
+* Expandir continuamente minhas habilidades técnicas e analíticas
 
 <br>
 
 ## 📊 Estatísticas no GitHub
 
 <p align="center">
-
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=oliwviraaa&theme=transparent&hide_border=true&ring=ff8fc7&fire=d4537e&currStreakLabel=d4537e&background=00000000" width="48%"/>
 </p>
 
@@ -52,4 +52,4 @@ Estudante de **Engenharia de Software** na **Universidade Católica de Brasília
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF8FC7,100:FFC1E3&height=120&section=footer"/>
 </div>
 
-<p align="center"><i>Obrigada pela visita! Vamos nos conectar 🌸</i></p>
+<p align="center"><i>Obrigada pela visita! Fique à vontade para explorar meus projetos e se conectar comigo.</i></p>
